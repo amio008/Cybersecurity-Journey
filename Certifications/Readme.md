@@ -15,7 +15,7 @@ My learning journey focuses on developing a strong foundation in cybersecurity p
 - **Platform:** Coursera
 - **Status:** Completed
 - **Description:** Introduces foundational cybersecurity concepts, security frameworks, common threats and vulnerabilities, and the roles and responsibilities of cybersecurity professionals.
-- **Certificate:** [View Certificate](Google/Foundations_of_Cybersecurity.pdf)
+- **Certificate:** [View Certificate](https://coursera.org/share/584f8d0c98e41880c2213cd284639f96)
 
 ### Cisco Networking Academy
 
@@ -23,7 +23,7 @@ My learning journey focuses on developing a strong foundation in cybersecurity p
 
 - **Status:** Completed
 - **Description:** Covers fundamental cybersecurity concepts, common cyber threats, vulnerabilities, and the importance of securing digital systems, networks, and information.
-- **Certificate:** [View Certificate](Cisco/Introduction_to_Cybersecurity.pdf)
+- **Certificate:** [View Certificate](https://www.credly.com/badges/ba00a73f-4ce6-4ef6-9b93-cc33cf4c1c5c/public_url)
 
 ### Fortinet
 
@@ -31,7 +31,7 @@ My learning journey focuses on developing a strong foundation in cybersecurity p
 
 - **Status:** Completed
 - **Description:** Explores the evolution of cybersecurity threats, the changing security landscape, and the role of modern security technologies in protecting digital environments.
-- **Certificate:** [View Certificate](Fortinet/NSE_2_Network_Security_Associate.pdf)
+- **Certificate:** [View Certificate](https://www.credly.com/badges/c7e4fc15-ad66-4071-9ac8-92da8f6404c5/public_url)
 
 ---
 
